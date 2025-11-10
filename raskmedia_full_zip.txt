@@ -1,0 +1,102 @@
+Jeg kan generere en ZIP-struktur med alle nødvendige filer til dit React + Tailwind website. Her er filerne, som du kan kopiere og gemme lokalt for at køre og deploye:
+
+```
+raskmedia-site/
+├── package.json
+├── tailwind.config.js
+├── postcss.config.js
+├── public/
+│   ├── index.html
+│   └── logo.svg  (indsæt dit logo her)
+└── src/
+    ├── index.js
+    ├── index.css
+    └── App.js  (kopiér koden fra din nuværende tekstdoc)
+```
+
+---
+
+**package.json:**
+```json
+{
+  "name": "raskmedia-site",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-scripts": "5.0.1"
+  },
+  "scripts": {
+    "start": "react-scripts start",
+    "build": "react-scripts build",
+    "test": "react-scripts test",
+    "eject": "react-scripts eject"
+  }
+}
+```
+
+**tailwind.config.js:**
+```js
+/** @type {import('tailwindcss').Config} */
+module.exports = {
+  content: ["./src/**/*.{js,jsx,ts,tsx}", "./public/index.html"],
+  theme: { extend: {} },
+  plugins: [],
+}
+```
+
+**postcss.config.js:**
+```js
+module.exports = {
+  plugins: {
+    tailwindcss: {},
+    autoprefixer: {},
+  },
+}
+```
+
+**public/index.html:**
+```html
+<!DOCTYPE html>
+<html lang="da">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RaskMedia</title>
+</head>
+<body>
+  <div id="root"></div>
+</body>
+</html>
+```
+
+**src/index.js:**
+```js
+import React from 'react';
+import ReactDOM from 'react-dom/client';
+import './index.css';
+import App from './App';
+
+const root = ReactDOM.createRoot(document.getElementById('root'));
+root.render(<App />);
+```
+
+**src/index.css:**
+```css
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+```
+
+**src/App.js:**
+- Brug hele koden fra denne tekstdoc (din nuværende App.js).
+
+---
+Når du har kopieret alle filer, kør i terminalen i projektmappen:
+```bash
+npm install
+npm start
+```
+- Dit site kører nu lokalt.
+- Til deployment upload til GitHub og deploy via Vercel.
